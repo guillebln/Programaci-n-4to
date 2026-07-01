@@ -3,8 +3,6 @@ Repositorio creado para almacenar codigos de la materia programacion de cuarto a
 from pathlib import Path
 import pypandoc
 
-text = """# Programación - 4° Año 🐍
-
 ## Objetivo
 Este repositorio reúne los trabajos, ejercicios y proyectos realizados durante la materia.
 
